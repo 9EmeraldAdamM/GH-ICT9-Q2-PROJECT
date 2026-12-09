@@ -1,0 +1,24 @@
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: url('https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/7d2741fe-599e-48c1-9474-4649114f02fb/OBMC+Primary+classroom+2.jpg') no-repeat center center fixed;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.form-box {
+  background-color: rgba(255, 255, 255, 0.9);
+  max-width: 850px;
+}
+
+.footer-container {
+  margin-top: auto;
+}

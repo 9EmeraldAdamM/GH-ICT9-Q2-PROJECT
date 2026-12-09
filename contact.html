@@ -6,57 +6,41 @@
     <title>Q2 Project</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <div class="header">
-    <nav class="navbar navbar-expand-sm navbar-dark bg-success">
+<body class="d-flex flex-column min-vh-100">
+    <nav class="navbar navbar-expand-sm navbar-dark bg-dark">
   <div class="container-fluid">
-    <img src="https://files.orangeapps.ph/disk001/School_Files/1/school-65/school_profile/1789004299-2727.png" width="70">
+    <a class="navbar-brand" href="index.html"><img src="/Q2/Q2-SW2/ob-logo.png" height="40" class="rounded-circle bg-white p-1"></a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="mynavbar">
       <ul class="navbar-nav me-auto">
         <li class="nav-item">
-        <div>
-        <a style="color: aliceblue" href="about.html">Home</a>
-        <a style="color: aliceblue" href="enroll.html">Enroll</a>
-        <a style="color: aliceblue" href="contact.html">Contact Us</a>
-          </div style="display: flex; justify-content: flex-end; text-align: right;"  class="btn-group">
-
+          <a class="nav-link" href="index.html">Home Page</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="courses.html">Courses Offer</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="enroll.html">Enroll Now</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="aboutus.html">About the Group Member</a>
         </li>
       </ul>
       <form class="d-flex">
         <input class="form-control me-2" type="text" placeholder="Search">
-        <button class="btn btn-light" type="button">Search</button>
+        <button class="btn btn-primary" type="button">Search</button>
       </form>
     </div>
   </div>
 </nav>
-    <!-- Latest compiled and minified CSS -->
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
-
-<!-- Latest compiled JavaScript -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-    <!-- <div class="navbar">
-        <div class="logo">
-            <a href="#">ICT Academy</a>
-        </div>
-        <div class="menu">
-            <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="#">About</a></li>
-                <li><a href="#">Services</a></li>
-                <li><a href="#">Contact</a></li>
-            </ul>
-        </div>
-        <div class="actions">
-            <ul>
-                <li><a href="#">Login</a></li>
-                <li><a href="#">Sign Up</a></li>
-                <li><a href="#" class="cta-button">Get Started</a></li>
-            </ul>
-        </div>
-    </div> -->
+    
 </div>
 </div>
 <section class="about">
@@ -99,8 +83,14 @@
     <button type="button" class="btn- btn-primary">
         Learn more
     </button>
-    <footer>
-    </footer>
+   </p>
 </div>
+
+<div class="footer-container mt-auto w-100">
+  <footer class="bg-dark text-white text-center py-2">
+    @2026 | Group 9 | 9-Emerald
+  </footer>
+</div>
+
 </body>
 </html>
